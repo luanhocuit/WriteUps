@@ -11,7 +11,7 @@
 
 ### Quét cổng TCP
 
-Đầu tiên, mình dùng Nmap để xác định các cổng mở trên máy mục tiêu. Đây là cú pháp tham khảo để quét toàn bộ cổng TCP và nhận diện dịch vụ.
+Đầu tiên, mình dùng Nmap để xác định các cổng mở trên máy mục tiêu.
 
 ```bash
 nmap -sS -p- -T4 -n --min-rate 500 "$TARGET_IP"
